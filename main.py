@@ -9,6 +9,7 @@ def print_hi(name):
     print(f'Hi, {name}')  # Press Ctrl+F8 to toggle the breakpoint.
     print(f'Hello world')
     print(0.1 + 0.2)
+    print('Hello')
 
 
 # Press the green button in the gutter to run the script.
