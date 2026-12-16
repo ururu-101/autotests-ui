@@ -1,7 +1,8 @@
+import pytest
 from playwright.sync_api import sync_playwright, expect
 
-def test_authorization():
-    
+@pytest.mark.authorization
+def test_authorization():    
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(headless=False)
 

@@ -1,5 +1,8 @@
 from playwright.sync_api import sync_playwright, expect
+import pytest
 
+@pytest.mark.courses
+@pytest.mark.regression
 def test_empty_courses_list():
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(headless=False)
@@ -45,6 +48,3 @@ def test_empty_courses_list():
         courses_header__description = page.get_by_test_id('courses-list-empty-view-description-text')
         expect(courses_header__description).to_be_visible()
         expect(courses_header__description).to_have_text('Results from the load test pipeline will be displayed here')
-
-        page.wait_for_timeout(2000)
-
