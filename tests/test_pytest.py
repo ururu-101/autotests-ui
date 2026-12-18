@@ -16,7 +16,7 @@ class TestLogin:
 
 @pytest.mark.regression
 def test_succsesfull_result():
-    assert 1 + 1 == 3
+    assert 1 + 1 == 2
 
 @pytest.mark.smoke
 def test_negative_result():
