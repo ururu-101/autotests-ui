@@ -1,5 +1,0 @@
-print('Alex')
-print(25 + 35)
-print('Я изучаю Python')
-print('Моя цель — QA Automation')
-print('Я учусь писать автотесты')
